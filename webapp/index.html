@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Frequently Asked Questions</h1>
+        </div>
+    </header>
+
+    <main>
+        <section id="faq" class="container">
+            <div class="faq-item">
+                <div class="faq-question" id="faq-q-1" role="button" aria-expanded="false" aria-controls="faq-a-1">
+                    <p>What is your return policy?</p>
+                    <span class="toggle-icon">+</span>
+                </div>
+                <div class="faq-answer" id="faq-a-1" aria-labelledby="faq-q-1">
+                    <p>You can return any item within 30 days of purchase, provided it is in its original condition. Please visit our returns page for more detailed instructions.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" id="faq-q-2" role="button" aria-expanded="false" aria-controls="faq-a-2">
+                    <p>How do I track my order?</p>
+                    <span class="toggle-icon">+</span>
+                </div>
+                <div class="faq-answer" id="faq-a-2" aria-labelledby="faq-q-2">
+                    <p>Once your order has shipped, you will receive an email with a tracking number. You can use this number on the carrier's website to track your package.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" id="faq-q-3" role="button" aria-expanded="false" aria-controls="faq-a-3">
+                    <p>Do you ship internationally?</p>
+                    <span class="toggle-icon">+</span>
+                </div>
+                <div class="faq-answer" id="faq-a-3" aria-labelledby="faq-q-3">
+                    <p>Yes, we ship to over 100 countries worldwide. Shipping costs and delivery times vary by destination. Please check our shipping policy for more details.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" id="faq-q-4" role="button" aria-expanded="false" aria-controls="faq-a-4">
+                    <p>What payment methods do you accept?</p>
+                    <span class="toggle-icon">+</span>
+                </div>
+                <div class="faq-answer" id="faq-a-4" aria-labelledby="faq-q-4">
+                    <p>We accept all major credit cards (Visa, MasterCard, American Express), PayPal, and Apple Pay.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="container">
+            <h2>Still have questions?</h2>
+            <p>If you can't find the answer you're looking for, please don't hesitate to contact us.</p>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Fictional Company. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
